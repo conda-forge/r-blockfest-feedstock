@@ -3,7 +3,7 @@
 
 package:
   name: r-blockfest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5dcc9bb3d57d5a7b9eaf7283acccd854ed1dc68071db9b0fd093816981f94b9
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
